@@ -1,0 +1,11 @@
+{
+ "simulate_test_s": 0.1905,
+ "asym_window_ms": 0.0656,
+ "coupling_test_ms": 0.0469,
+ "flow_decision_s": 0.0664,
+ "divergence_test_ms": 0.7586,
+ "ramp_onset_s": 0.0078,
+ "participant_s": 0.9,
+ "windows": 42,
+ "cycles": 1890
+}

@@ -1,0 +1,181 @@
+src,dst,mx,my,reverse,decision,z,nseg
+Patient1,Patient2,Right Vastus medialis,Left Gluteus maximus,False,0,0.9359724082917814,29
+Patient1,Patient2,Right Vastus medialis,Left Gluteus maximus,True,0,0.10726323675874044,29
+Patient1,Patient2,Right Vastus medialis,Left Semitendinosus,False,0,0.33680157302060465,29
+Patient1,Patient2,Right Vastus medialis,Left Semitendinosus,True,0,0.24377705995477528,29
+Patient1,Patient2,Right Vastus medialis,Left Biceps femoris caput longus,False,0,1.2425116003019379,29
+Patient1,Patient2,Right Vastus medialis,Left Biceps femoris caput longus,True,0,1.2176612241309703,29
+Patient1,Patient2,Right Vastus medialis,Left Gastrocnemius medialis,False,0,1.355961966018554,29
+Patient1,Patient2,Right Vastus medialis,Left Gastrocnemius medialis,True,0,1.3790284722661634,29
+Patient1,Patient2,Right Vastus medialis,Left Gastrocnemius lateralis,False,0,0.9718473683532731,29
+Patient1,Patient2,Right Vastus medialis,Left Gastrocnemius lateralis,True,0,1.2868630793550766,29
+Patient1,Patient2,Right Rectus femoris,Left Gluteus maximus,False,0,0.9603889138627256,29
+Patient1,Patient2,Right Rectus femoris,Left Gluteus maximus,True,0,0.779174861728484,29
+Patient1,Patient2,Right Rectus femoris,Left Semitendinosus,False,0,0.7368278070291617,29
+Patient1,Patient2,Right Rectus femoris,Left Semitendinosus,True,0,0.7064708523568118,29
+Patient1,Patient2,Right Rectus femoris,Left Biceps femoris caput longus,False,0,1.242178958653134,29
+Patient1,Patient2,Right Rectus femoris,Left Biceps femoris caput longus,True,0,1.2771970219265012,29
+Patient1,Patient2,Right Rectus femoris,Left Gastrocnemius medialis,False,0,1.5256381373178458,29
+Patient1,Patient2,Right Rectus femoris,Left Gastrocnemius medialis,True,0,1.4849884447929123,29
+Patient1,Patient2,Right Rectus femoris,Left Gastrocnemius lateralis,False,0,0.7765709507503854,29
+Patient1,Patient2,Right Rectus femoris,Left Gastrocnemius lateralis,True,0,0.7813772191368143,29
+Patient1,Patient2,Right Tibialis anterior,Left Gluteus maximus,False,0,-0.19936722186595376,29
+Patient1,Patient2,Right Tibialis anterior,Left Gluteus maximus,True,0,-0.5397878389006004,29
+Patient1,Patient2,Right Tibialis anterior,Left Semitendinosus,False,0,-0.7310410348219671,29
+Patient1,Patient2,Right Tibialis anterior,Left Semitendinosus,True,0,-0.5072796815537384,29
+Patient1,Patient2,Right Tibialis anterior,Left Biceps femoris caput longus,False,0,0.8799786875607917,29
+Patient1,Patient2,Right Tibialis anterior,Left Biceps femoris caput longus,True,0,0.8766375423674133,29
+Patient1,Patient2,Right Tibialis anterior,Left Gastrocnemius medialis,False,0,-0.008248794288335328,29
+Patient1,Patient2,Right Tibialis anterior,Left Gastrocnemius medialis,True,0,-0.266896075227591,29
+Patient1,Patient2,Right Tibialis anterior,Left Gastrocnemius lateralis,False,0,-0.3780317351148507,29
+Patient1,Patient2,Right Tibialis anterior,Left Gastrocnemius lateralis,True,0,-0.3151110122339933,29
+Patient1,Patient3,Right Vastus medialis,Left Gluteus maximus,False,0,1.4757140109108016,15
+Patient1,Patient3,Right Vastus medialis,Left Gluteus maximus,True,0,1.5191543372417808,15
+Patient1,Patient3,Right Vastus medialis,Left Semitendinosus,False,0,1.2683104404833623,15
+Patient1,Patient3,Right Vastus medialis,Left Semitendinosus,True,0,1.2561169810550308,15
+Patient1,Patient3,Right Vastus medialis,Left Biceps femoris caput longus,False,0,0.3378118652131287,15
+Patient1,Patient3,Right Vastus medialis,Left Biceps femoris caput longus,True,0,0.4464553360875859,15
+Patient1,Patient3,Right Vastus medialis,Left Gastrocnemius medialis,False,0,0.7313347203578417,15
+Patient1,Patient3,Right Vastus medialis,Left Gastrocnemius medialis,True,0,0.7057093644242477,15
+Patient1,Patient3,Right Vastus medialis,Left Gastrocnemius lateralis,False,0,0.9311291055904215,15
+Patient1,Patient3,Right Vastus medialis,Left Gastrocnemius lateralis,True,0,0.5273845200721563,15
+Patient1,Patient3,Right Rectus femoris,Left Gluteus maximus,False,0,0.9197632047638589,15
+Patient1,Patient3,Right Rectus femoris,Left Gluteus maximus,True,0,0.9304068487732093,15
+Patient1,Patient3,Right Rectus femoris,Left Semitendinosus,False,0,0.5186498426126515,15
+Patient1,Patient3,Right Rectus femoris,Left Semitendinosus,True,0,0.4373173998332745,15
+Patient1,Patient3,Right Rectus femoris,Left Biceps femoris caput longus,False,0,0.3537323268653652,15
+Patient1,Patient3,Right Rectus femoris,Left Biceps femoris caput longus,True,0,0.3593356211475773,15
+Patient1,Patient3,Right Rectus femoris,Left Gastrocnemius medialis,False,0,0.6954565903863116,15
+Patient1,Patient3,Right Rectus femoris,Left Gastrocnemius medialis,True,0,0.6716770190591476,15
+Patient1,Patient3,Right Rectus femoris,Left Gastrocnemius lateralis,False,0,0.07474378748250236,15
+Patient1,Patient3,Right Rectus femoris,Left Gastrocnemius lateralis,True,0,-0.024982007822920087,15
+Patient1,Patient3,Right Tibialis anterior,Left Gluteus maximus,False,0,0.9126315051544306,15
+Patient1,Patient3,Right Tibialis anterior,Left Gluteus maximus,True,0,0.8568608775411263,15
+Patient1,Patient3,Right Tibialis anterior,Left Semitendinosus,False,0,0.3218559429688067,15
+Patient1,Patient3,Right Tibialis anterior,Left Semitendinosus,True,0,0.31988946174877236,15
+Patient1,Patient3,Right Tibialis anterior,Left Biceps femoris caput longus,False,0,0.4866660123997443,15
+Patient1,Patient3,Right Tibialis anterior,Left Biceps femoris caput longus,True,0,0.4298265781153516,15
+Patient1,Patient3,Right Tibialis anterior,Left Gastrocnemius medialis,False,0,0.4001687365669836,15
+Patient1,Patient3,Right Tibialis anterior,Left Gastrocnemius medialis,True,0,0.3675064587765423,15
+Patient1,Patient3,Right Tibialis anterior,Left Gastrocnemius lateralis,False,0,-0.13242969565694898,15
+Patient1,Patient3,Right Tibialis anterior,Left Gastrocnemius lateralis,True,0,-0.11365895239025126,15
+Patient2,Patient1,Right Vastus medialis,Left Gluteus maximus,False,0,1.01149349654417,29
+Patient2,Patient1,Right Vastus medialis,Left Gluteus maximus,True,0,0.5296707214432006,29
+Patient2,Patient1,Right Vastus medialis,Left Semitendinosus,False,0,0.7787478718375942,29
+Patient2,Patient1,Right Vastus medialis,Left Semitendinosus,True,0,1.3086534266689844,29
+Patient2,Patient1,Right Vastus medialis,Left Biceps femoris caput longus,False,0,0.6995641164130993,29
+Patient2,Patient1,Right Vastus medialis,Left Biceps femoris caput longus,True,0,1.0748367651843649,29
+Patient2,Patient1,Right Vastus medialis,Left Gastrocnemius medialis,False,0,1.5174222296394706,29
+Patient2,Patient1,Right Vastus medialis,Left Gastrocnemius medialis,True,0,1.536273189768639,29
+Patient2,Patient1,Right Vastus medialis,Left Gastrocnemius lateralis,False,0,1.0851501507476493,29
+Patient2,Patient1,Right Vastus medialis,Left Gastrocnemius lateralis,True,0,1.1196709084874479,29
+Patient2,Patient1,Right Rectus femoris,Left Gluteus maximus,False,0,0.4234801921741921,29
+Patient2,Patient1,Right Rectus femoris,Left Gluteus maximus,True,0,0.12934356810741288,29
+Patient2,Patient1,Right Rectus femoris,Left Semitendinosus,False,0,0.6628937282005439,29
+Patient2,Patient1,Right Rectus femoris,Left Semitendinosus,True,0,1.0582314900742475,29
+Patient2,Patient1,Right Rectus femoris,Left Biceps femoris caput longus,False,0,0.7568137521799624,29
+Patient2,Patient1,Right Rectus femoris,Left Biceps femoris caput longus,True,0,1.308033288986661,29
+Patient2,Patient1,Right Rectus femoris,Left Gastrocnemius medialis,False,0,1.6875385747165037,29
+Patient2,Patient1,Right Rectus femoris,Left Gastrocnemius medialis,True,0,1.745013400893246,29
+Patient2,Patient1,Right Rectus femoris,Left Gastrocnemius lateralis,False,0,1.4077328308725008,29
+Patient2,Patient1,Right Rectus femoris,Left Gastrocnemius lateralis,True,0,1.425727599978369,29
+Patient2,Patient1,Right Tibialis anterior,Left Gluteus maximus,False,0,-1.1798747747720153,29
+Patient2,Patient1,Right Tibialis anterior,Left Gluteus maximus,True,0,-1.065953101054018,29
+Patient2,Patient1,Right Tibialis anterior,Left Semitendinosus,False,0,-1.6743005914273639,29
+Patient2,Patient1,Right Tibialis anterior,Left Semitendinosus,True,0,-1.1675586530447457,29
+Patient2,Patient1,Right Tibialis anterior,Left Biceps femoris caput longus,False,0,-1.4743043383809524,29
+Patient2,Patient1,Right Tibialis anterior,Left Biceps femoris caput longus,True,0,-1.3785958765233475,29
+Patient2,Patient1,Right Tibialis anterior,Left Gastrocnemius medialis,False,0,-0.8830623503519895,29
+Patient2,Patient1,Right Tibialis anterior,Left Gastrocnemius medialis,True,0,-0.19699307782719194,29
+Patient2,Patient1,Right Tibialis anterior,Left Gastrocnemius lateralis,False,0,-0.22300255713534828,29
+Patient2,Patient1,Right Tibialis anterior,Left Gastrocnemius lateralis,True,0,0.6847470133167823,29
+Patient2,Patient3,Right Vastus medialis,Left Gluteus maximus,False,0,0.28484797061577327,15
+Patient2,Patient3,Right Vastus medialis,Left Gluteus maximus,True,0,0.24268084251535854,15
+Patient2,Patient3,Right Vastus medialis,Left Semitendinosus,False,0,-0.15484222471695608,15
+Patient2,Patient3,Right Vastus medialis,Left Semitendinosus,True,0,-0.10135845543326065,15
+Patient2,Patient3,Right Vastus medialis,Left Biceps femoris caput longus,False,0,0.2303988619991106,15
+Patient2,Patient3,Right Vastus medialis,Left Biceps femoris caput longus,True,0,0.12655686600027208,15
+Patient2,Patient3,Right Vastus medialis,Left Gastrocnemius medialis,False,0,-0.3265589802814972,15
+Patient2,Patient3,Right Vastus medialis,Left Gastrocnemius medialis,True,0,-0.24886786928542362,15
+Patient2,Patient3,Right Vastus medialis,Left Gastrocnemius lateralis,False,0,0.690816081291225,15
+Patient2,Patient3,Right Vastus medialis,Left Gastrocnemius lateralis,True,0,0.7474930752344614,15
+Patient2,Patient3,Right Rectus femoris,Left Gluteus maximus,False,0,0.1664698026478896,15
+Patient2,Patient3,Right Rectus femoris,Left Gluteus maximus,True,0,0.0356676043216425,15
+Patient2,Patient3,Right Rectus femoris,Left Semitendinosus,False,0,-0.528398461474208,15
+Patient2,Patient3,Right Rectus femoris,Left Semitendinosus,True,0,-0.6200272789853507,15
+Patient2,Patient3,Right Rectus femoris,Left Biceps femoris caput longus,False,1,2.082442573182962,15
+Patient2,Patient3,Right Rectus femoris,Left Biceps femoris caput longus,True,0,1.568013422516805,15
+Patient2,Patient3,Right Rectus femoris,Left Gastrocnemius medialis,False,0,-0.35639563620382697,15
+Patient2,Patient3,Right Rectus femoris,Left Gastrocnemius medialis,True,0,-0.43003984059713557,15
+Patient2,Patient3,Right Rectus femoris,Left Gastrocnemius lateralis,False,0,0.9712543127985954,15
+Patient2,Patient3,Right Rectus femoris,Left Gastrocnemius lateralis,True,0,0.8894823048935405,15
+Patient2,Patient3,Right Tibialis anterior,Left Gluteus maximus,False,0,0.5198559367548243,15
+Patient2,Patient3,Right Tibialis anterior,Left Gluteus maximus,True,0,0.5934926174737836,15
+Patient2,Patient3,Right Tibialis anterior,Left Semitendinosus,False,0,0.6531888330348754,15
+Patient2,Patient3,Right Tibialis anterior,Left Semitendinosus,True,0,0.6839278913746365,15
+Patient2,Patient3,Right Tibialis anterior,Left Biceps femoris caput longus,False,0,0.06393603357404264,15
+Patient2,Patient3,Right Tibialis anterior,Left Biceps femoris caput longus,True,0,0.024375824643980765,15
+Patient2,Patient3,Right Tibialis anterior,Left Gastrocnemius medialis,False,0,-0.9569888482424584,15
+Patient2,Patient3,Right Tibialis anterior,Left Gastrocnemius medialis,True,0,-0.8598137729807678,15
+Patient2,Patient3,Right Tibialis anterior,Left Gastrocnemius lateralis,False,0,-0.31686003334860097,15
+Patient2,Patient3,Right Tibialis anterior,Left Gastrocnemius lateralis,True,0,-0.2272462579098784,15
+Patient3,Patient1,Right Vastus medialis,Left Gluteus maximus,False,0,-1.0349894199629937,15
+Patient3,Patient1,Right Vastus medialis,Left Gluteus maximus,True,0,-1.0167217780086937,15
+Patient3,Patient1,Right Vastus medialis,Left Semitendinosus,False,0,0.24705345693107097,15
+Patient3,Patient1,Right Vastus medialis,Left Semitendinosus,True,0,0.4384202057040505,15
+Patient3,Patient1,Right Vastus medialis,Left Biceps femoris caput longus,False,0,-0.2730351705247109,15
+Patient3,Patient1,Right Vastus medialis,Left Biceps femoris caput longus,True,0,0.16023602037589246,15
+Patient3,Patient1,Right Vastus medialis,Left Gastrocnemius medialis,False,0,-1.140484135589823,15
+Patient3,Patient1,Right Vastus medialis,Left Gastrocnemius medialis,True,0,-0.45784755327190263,15
+Patient3,Patient1,Right Vastus medialis,Left Gastrocnemius lateralis,False,0,0.2283890794791514,15
+Patient3,Patient1,Right Vastus medialis,Left Gastrocnemius lateralis,True,0,0.438811597771246,15
+Patient3,Patient1,Right Rectus femoris,Left Gluteus maximus,False,0,-0.5172565037193602,15
+Patient3,Patient1,Right Rectus femoris,Left Gluteus maximus,True,0,-0.7719267163596852,15
+Patient3,Patient1,Right Rectus femoris,Left Semitendinosus,False,0,-0.6739602352504724,15
+Patient3,Patient1,Right Rectus femoris,Left Semitendinosus,True,0,-0.5526073155059661,15
+Patient3,Patient1,Right Rectus femoris,Left Biceps femoris caput longus,False,0,0.8134632323880258,15
+Patient3,Patient1,Right Rectus femoris,Left Biceps femoris caput longus,True,0,0.9667291617151065,15
+Patient3,Patient1,Right Rectus femoris,Left Gastrocnemius medialis,False,0,-0.6254043991828442,15
+Patient3,Patient1,Right Rectus femoris,Left Gastrocnemius medialis,True,0,-0.14397018200081707,15
+Patient3,Patient1,Right Rectus femoris,Left Gastrocnemius lateralis,False,0,0.46127542406803124,15
+Patient3,Patient1,Right Rectus femoris,Left Gastrocnemius lateralis,True,0,0.5220530624730456,15
+Patient3,Patient1,Right Tibialis anterior,Left Gluteus maximus,False,0,-0.787297772858123,15
+Patient3,Patient1,Right Tibialis anterior,Left Gluteus maximus,True,0,-1.0926483114465557,15
+Patient3,Patient1,Right Tibialis anterior,Left Semitendinosus,False,0,1.4952255871040017,15
+Patient3,Patient1,Right Tibialis anterior,Left Semitendinosus,True,0,1.8846300733823014,15
+Patient3,Patient1,Right Tibialis anterior,Left Biceps femoris caput longus,False,0,0.18260219865960178,15
+Patient3,Patient1,Right Tibialis anterior,Left Biceps femoris caput longus,True,0,0.586995438014752,15
+Patient3,Patient1,Right Tibialis anterior,Left Gastrocnemius medialis,False,0,-0.6083124262150268,15
+Patient3,Patient1,Right Tibialis anterior,Left Gastrocnemius medialis,True,0,-0.30764398044877694,15
+Patient3,Patient1,Right Tibialis anterior,Left Gastrocnemius lateralis,False,0,0.11695946760513709,15
+Patient3,Patient1,Right Tibialis anterior,Left Gastrocnemius lateralis,True,0,0.20072588646739056,15
+Patient3,Patient2,Right Vastus medialis,Left Gluteus maximus,False,0,-0.42291087392955024,15
+Patient3,Patient2,Right Vastus medialis,Left Gluteus maximus,True,0,-0.47137048199812265,15
+Patient3,Patient2,Right Vastus medialis,Left Semitendinosus,False,0,-1.1061720320166082,15
+Patient3,Patient2,Right Vastus medialis,Left Semitendinosus,True,0,-1.095961407562772,15
+Patient3,Patient2,Right Vastus medialis,Left Biceps femoris caput longus,False,0,-1.249097022961053,15
+Patient3,Patient2,Right Vastus medialis,Left Biceps femoris caput longus,True,0,-1.162297906286585,15
+Patient3,Patient2,Right Vastus medialis,Left Gastrocnemius medialis,False,0,0.9003439261468495,15
+Patient3,Patient2,Right Vastus medialis,Left Gastrocnemius medialis,True,0,0.8743417706158739,15
+Patient3,Patient2,Right Vastus medialis,Left Gastrocnemius lateralis,False,0,1.1752963289301281,15
+Patient3,Patient2,Right Vastus medialis,Left Gastrocnemius lateralis,True,0,1.1798864439854955,15
+Patient3,Patient2,Right Rectus femoris,Left Gluteus maximus,False,0,0.759379066981432,15
+Patient3,Patient2,Right Rectus femoris,Left Gluteus maximus,True,0,0.6314233346397679,15
+Patient3,Patient2,Right Rectus femoris,Left Semitendinosus,False,0,-0.9822606414255974,15
+Patient3,Patient2,Right Rectus femoris,Left Semitendinosus,True,0,-0.9399365122223898,15
+Patient3,Patient2,Right Rectus femoris,Left Biceps femoris caput longus,False,0,-1.4506150717855915,15
+Patient3,Patient2,Right Rectus femoris,Left Biceps femoris caput longus,True,0,-1.3761620014795934,15
+Patient3,Patient2,Right Rectus femoris,Left Gastrocnemius medialis,False,0,-0.021971484339847924,15
+Patient3,Patient2,Right Rectus femoris,Left Gastrocnemius medialis,True,0,-0.10410020848869615,15
+Patient3,Patient2,Right Rectus femoris,Left Gastrocnemius lateralis,False,0,0.654228969911285,15
+Patient3,Patient2,Right Rectus femoris,Left Gastrocnemius lateralis,True,0,0.7181008263297668,15
+Patient3,Patient2,Right Tibialis anterior,Left Gluteus maximus,False,0,-0.2462535762336798,15
+Patient3,Patient2,Right Tibialis anterior,Left Gluteus maximus,True,0,-0.3324244182399551,15
+Patient3,Patient2,Right Tibialis anterior,Left Semitendinosus,False,0,-1.175841816039,15
+Patient3,Patient2,Right Tibialis anterior,Left Semitendinosus,True,0,-1.0310982946324896,15
+Patient3,Patient2,Right Tibialis anterior,Left Biceps femoris caput longus,False,0,-0.3561813538840579,15
+Patient3,Patient2,Right Tibialis anterior,Left Biceps femoris caput longus,True,0,-0.21993247295559437,15
+Patient3,Patient2,Right Tibialis anterior,Left Gastrocnemius medialis,False,0,-0.32614179510342883,15
+Patient3,Patient2,Right Tibialis anterior,Left Gastrocnemius medialis,True,0,-0.3952468694702899,15
+Patient3,Patient2,Right Tibialis anterior,Left Gastrocnemius lateralis,False,0,0.739799765670628,15
+Patient3,Patient2,Right Tibialis anterior,Left Gastrocnemius lateralis,True,0,0.7278251550466542,15
